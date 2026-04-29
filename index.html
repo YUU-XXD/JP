@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>福岡六日遊 ・ 2025/5/23 - 5/28</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --sakura: #e8536a;
+    --sakura-light: #fce4e7;
+    --ink: #2b2b2b;
+    --ink-soft: #5a5a5a;
+    --paper: #fdfaf4;
+    --gold: #c9a961;
+    --line: #e8e2d5;
+    --indigo: #2a4d69;
+  }
+
+  body {
+    font-family: "Noto Sans TC", "Noto Serif JP", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ===== Hero ===== */
+  .hero {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    background:
+      linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.45)),
+      url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=2000&q=80') center/cover;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .hero::before {
+    content: '福岡';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: "Shippori Mincho", serif;
+    font-size: clamp(18rem, 35vw, 30rem);
+    color: rgba(255,255,255,0.06);
+    font-weight: 800;
+    pointer-events: none;
+    letter-spacing: 0.1em;
+    z-index: 1;
+  }
+
+  .hero-content { position: relative; z-index: 2; }
+
+  .hero-tag {
+    font-family: "Noto Serif JP", serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.4em;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+  }
+
+  .hero h1 {
+    font-family: "Shippori Mincho", "Noto Serif JP", serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+
+  .hero-sub {
+    font-family: "Noto Serif JP", serif;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    letter-spacing: 0.3em;
+    opacity: 0.95;
+    margin-bottom: 2rem;
+  }
+
+  .hero-dates {
+    display: inline-block;
+    padding: 0.7rem 2rem;
+    border: 1px solid rgba(255,255,255,0.6);
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.1);
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    z-index: 2;
+    animation: bounce 2s infinite;
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+  }
+
+  /* ===== Container ===== */
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  /* ===== Section title ===== */
+  .section { padding: 80px 0; }
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .section-title .jp {
+    font-family: "Noto Serif JP", serif;
+    color: var(--sakura);
+    font-size: 0.85rem;
+    letter-spacing: 0.5em;
+    margin-bottom: 0.6rem;
+    display: block;
+  }
+  .section-title h2 {
+    font-family: "Shippori Mincho", serif;
+    font-size: 2.2rem;
+    letter-spacing: 0.15em;
+    color: var(--ink);
+    position: relative;
+    display: inline-block;
+    padding-bottom: 1rem;
+  }
+  .section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 2px;
+    background: var(--sakura);
+  }
+
+  /* ===== Hotel card ===== */
+  .hotel-section { background: #fff; }
+  .hotel-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+  }
+  .hotel-image {
+    background:
+      linear-gradient(135deg, rgba(232,83,106,0.1), rgba(42,77,105,0.2)),
+      url('https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1200&q=80') center/cover;
+    min-height: 280px;
+  }
+  .hotel-info { padding: 40px; }
+  .hotel-info .label {
+    font-family: "Noto Serif JP", serif;
+    color: var(--sakura);
+    font-size: 0.8rem;
+    letter-spacing: 0.4em;
+    margin-bottom: 0.5rem;
+  }
+  .hotel-info h3 {
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.05em;
+  }
+  .hotel-info .row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+  .hotel-info .row .icon {
+    color: var(--sakura);
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* ===== Day tabs ===== */
+  .days-section { background: var(--paper); }
+
+  .day-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 50px;
+  }
+  .day-tab {
+    padding: 12px 22px;
+    border: 1px solid var(--line);
+    background: #fff;
+    cursor: pointer;
+    font-family: "Noto Serif JP", serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    color: var(--ink-soft);
+    transition: all 0.3s;
+    white-space: nowrap;
+  }
+  .day-tab .num {
+    display: block;
+    font-size: 1.4rem;
+    color: var(--sakura);
+    font-weight: 700;
+    margin-bottom: 2px;
+  }
+  .day-tab:hover { border-color: var(--sakura); color: var(--ink); }
+  .day-tab.active {
+    background: var(--sakura);
+    border-color: var(--sakura);
+    color: #fff;
+  }
+  .day-tab.active .num { color: #fff; }
+
+  /* ===== Day panel ===== */
+  .day-panel { display: none; animation: fadeIn 0.5s; }
+  .day-panel.active { display: block; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .day-header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  .day-header .date {
+    font-family: "Shippori Mincho", serif;
+    font-size: 3rem;
+    color: var(--ink);
+    letter-spacing: 0.05em;
+  }
+  .day-header .day-name {
+    font-family: "Noto Serif JP", serif;
+    font-size: 1.1rem;
+    color: var(--sakura);
+    letter-spacing: 0.4em;
+    margin-top: 0.5rem;
+  }
+  .day-header .theme {
+    font-size: 1rem;
+    color: var(--ink-soft);
+    margin-top: 1rem;
+    letter-spacing: 0.2em;
+  }
+
+  /* ===== Timeline ===== */
+  .timeline {
+    position: relative;
+    padding-left: 30px;
+    border-left: 2px solid var(--line);
+    margin-left: 20px;
+  }
+
+  .event {
+    position: relative;
+    margin-bottom: 35px;
+    padding-left: 20px;
+  }
+  .event::before {
+    content: '';
+    position: absolute;
+    left: -39px;
+    top: 8px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #fff;
+    border: 3px solid var(--sakura);
+    z-index: 1;
+  }
+
+  .event-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    padding: 22px 26px;
+    transition: all 0.3s;
+  }
+  .event-card:hover {
+    border-color: var(--sakura);
+    box-shadow: 0 6px 25px rgba(232,83,106,0.1);
+    transform: translateY(-2px);
+  }
+
+  .event-meta {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .event-time {
+    font-family: "Noto Serif JP", serif;
+    color: var(--sakura);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+  }
+  .event-tag {
+    font-size: 0.7rem;
+    padding: 3px 10px;
+    background: var(--sakura-light);
+    color: var(--sakura);
+    letter-spacing: 0.1em;
+    border-radius: 2px;
+  }
+  .event-tag.transport { background: #e8eef5; color: var(--indigo); }
+  .event-tag.meal { background: #fef0e0; color: #c66800; }
+  .event-tag.shop { background: #f0ebe0; color: var(--gold); }
+  .event-tag.booked { background: var(--sakura); color: #fff; }
+  .event-tag.attraction { background: #e6f0e8; color: #4a7c59; }
+
+  .event-title {
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.2rem;
+    color: var(--ink);
+    margin-bottom: 6px;
+    letter-spacing: 0.05em;
+  }
+  .event-desc {
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+  .event-desc .hi {
+    background: linear-gradient(transparent 60%, #fff3a3 60%);
+    padding: 0 2px;
+  }
+  .event-desc ul { padding-left: 18px; margin-top: 6px; }
+  .event-desc li { margin-bottom: 3px; }
+
+  .event-info {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--line);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+  .event-info span { margin-right: 16px; }
+
+  /* 地圖連結按鈕 */
+  .map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 8px;
+    padding: 3px 10px;
+    background: #eef3fa;
+    color: var(--indigo);
+    border: 1px solid #d8e2f0;
+    font-size: 0.72rem;
+    font-family: "Noto Sans TC", sans-serif;
+    text-decoration: none;
+    letter-spacing: 0.05em;
+    border-radius: 3px;
+    transition: all 0.2s;
+    vertical-align: middle;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .map-link:hover {
+    background: var(--indigo);
+    color: #fff;
+    border-color: var(--indigo);
+    transform: translateY(-1px);
+  }
+  .map-link.hotel-map {
+    margin-left: 0;
+    margin-top: 12px;
+    padding: 8px 18px;
+    font-size: 0.85rem;
+  }
+
+  /* ===== Shopping ===== */
+  .shopping-section { background: #fff; padding: 80px 0; }
+  .shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  .shop-card {
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    transition: all 0.3s;
+  }
+  .shop-card:hover {
+    border-color: var(--sakura);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+  }
+  .shop-card .ico {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    display: block;
+  }
+  .shop-card h4 {
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+    letter-spacing: 0.05em;
+  }
+  .shop-card p {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--ink);
+    color: rgba(255,255,255,0.7);
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+  }
+  footer .jp {
+    font-family: "Noto Serif JP", serif;
+    color: var(--sakura);
+    margin-bottom: 0.6rem;
+    letter-spacing: 0.4em;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 768px) {
+    .hotel-card { grid-template-columns: 1fr; }
+    .hotel-info { padding: 30px 24px; }
+    .day-header .date { font-size: 2.2rem; }
+    .timeline { padding-left: 20px; margin-left: 10px; }
+    .event { padding-left: 12px; }
+    .event::before { left: -29px; }
+    .event-card { padding: 18px 20px; }
+    .section { padding: 60px 0; }
+    .day-tab { padding: 10px 16px; font-size: 0.85rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tag">F U K U O K A ・ 2 0 2 5</div>
+    <h1>福岡六日遊</h1>
+    <div class="hero-sub">ふ く お か の 旅</div>
+    <div class="hero-dates">2025 / 05 / 23 — 05 / 28</div>
+  </div>
+  <div class="scroll-hint">SCROLL ▼</div>
+</section>
+
+<!-- Hotel -->
+<section class="section hotel-section">
+  <div class="container">
+    <div class="section-title">
+      <span class="jp">H O T E L</span>
+      <h2>下榻飯店</h2>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-image"></div>
+      <div class="hotel-info">
+        <div class="label">A C C O M M O D A T I O N</div>
+        <h3>Amistad Hotel Fukuoka</h3>
+        <a class="map-link hotel-map" href="https://www.google.com/maps/search/?api=1&query=Amistad+Hotel+Fukuoka" target="_blank" rel="noopener">📍 在 Google 地圖開啟</a>
+        <div class="row" style="margin-top: 18px;">
+          <span class="icon">●</span>
+          <span>3-13-12 Hakata Ekimae, 博多, 福岡, 日本, 812-0011</span>
+        </div>
+        <div class="row">
+          <span class="icon">●</span>
+          <span>3 Chome-13-12 Hakata Ekimae, Hakata Ward, Fukuoka, 812-0011 日本</span>
+        </div>
+        <div class="row">
+          <span class="icon">●</span>
+          <span>+81 92-483-2878</span>
+        </div>
+        <div class="row">
+          <span class="icon">●</span>
+          <span>退房時間：5/28 11:00 前</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Days -->
+<section class="section days-section">
+  <div class="container">
+    <div class="section-title">
+      <span class="jp">I T I N E R A R Y</span>
+      <h2>每日行程</h2>
+    </div>
+
+    <div class="day-tabs">
+      <div class="day-tab active" data-day="1"><span class="num">D1</span>5/23 六</div>
+      <div class="day-tab" data-day="2"><span class="num">D2</span>5/24 日</div>
+      <div class="day-tab" data-day="3"><span class="num">D3</span>5/25 一</div>
+      <div class="day-tab" data-day="4"><span class="num">D4</span>5/26 二</div>
+      <div class="day-tab" data-day="5"><span class="num">D5</span>5/27 三</div>
+      <div class="day-tab" data-day="6"><span class="num">D6</span>5/28 四</div>
+    </div>
+
+    <!-- Day 1 -->
+    <div class="day-panel active" id="day-1">
+      <div class="day-header">
+        <div class="date">5 / 23</div>
+        <div class="day-name">SATURDAY ・ 第一天</div>
+        <div class="theme">台中 → 機場 → 福岡</div>
+      </div>
+      <div class="timeline">
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">10:00</span>
+              <span class="event-tag transport">交通</span>
+            </div>
+            <div class="event-title">出發前往桃園機場</div>
+            <div class="event-desc"><span class="hi">確切時間跟機場接送再確認</span>，車資 $2800/4 人</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">14:40 → 18:05</span>
+              <span class="event-tag transport">航班 CI128</span>
+            </div>
+            <div class="event-title">桃園機場 第二航廈 → 福岡機場 第一航廈 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=桃園國際機場第二航廈" target="_blank" rel="noopener">📍 桃園</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=福岡空港第1ターミナル" target="_blank" rel="noopener">📍 福岡</a></div>
+            <div class="event-desc">
+              黃：16:40 → 20:00<br>
+              入境手續約 1 小時
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">19:00+</span>
+              <span class="event-tag transport">交通</span>
+            </div>
+            <div class="event-title">機場 → 飯店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Amistad+Hotel+Fukuoka" target="_blank" rel="noopener">📍 飯店</a></div>
+            <div class="event-desc">
+              <ul>
+                <li>巴士：400 日圓/人，6-7 月台，約 30 分鐘</li>
+                <li>計程車：A3 出入口 4 月台，¥1500~2000，約 15 分鐘</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">夜遊</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">博多運河城 / Yodobashi <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Canal+City+Hakata+博多運河城" target="_blank" rel="noopener">📍 運河城</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Yodobashi+Hakata+ヨドバシ博多" target="_blank" rel="noopener">📍 Yodobashi</a></div>
+            <div class="event-desc">博多運河城（營業至 21:00），21 點有水舞秀；或逛 Yodobashi（營業至 22:00）</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">晚餐</span>
+              <span class="event-tag meal">美食</span>
+            </div>
+            <div class="event-title">燒肉 八十八 YASOHACHI <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=焼肉+八十八+YASOHACHI+博多" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">營業至 00:00，<span class="hi">等黃一起</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="day-panel" id="day-2">
+      <div class="day-header">
+        <div class="date">5 / 24</div>
+        <div class="day-name">SUNDAY ・ 第二天</div>
+        <div class="theme">門司港・下關</div>
+      </div>
+      <div class="timeline">
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">08:53 → 09:09</span>
+              <span class="event-tag booked">已訂 QR</span>
+              <span class="event-tag transport">Mizuho 602 JR</span>
+            </div>
+            <div class="event-title">博多 → 小倉 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=博多駅" target="_blank" rel="noopener">📍 博多</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=小倉駅" target="_blank" rel="noopener">📍 小倉</a></div>
+            <div class="event-desc">月台 12（可能變動）</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">轉乘</span>
+              <span class="event-tag transport">山陽本線</span>
+            </div>
+            <div class="event-title">小倉 → 門司港 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=門司港駅" target="_blank" rel="noopener">📍 門司港駅</a></div>
+            <div class="event-desc">先通過新幹線轉乘 JR 線的專用閘門，再依照「<span class="hi">鹿兒島本線</span>」及「<span class="hi">門司港方面</span>」指標，至正確月台轉乘開往門司港的「普通＆快速列車」。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">上午</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">門司港懷舊區 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=門司港レトロ" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">漫步在懷舊老街，欣賞港邊風景。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">11:00</span>
+              <span class="event-tag meal">午餐</span>
+            </div>
+            <div class="event-title">燒咖哩 Princess Phi Phi <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Princess+Pipi+門司港+焼きカレー" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc"><span class="hi">要提前排</span></div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">下午</span>
+              <span class="event-tag transport">渡輪</span>
+            </div>
+            <div class="event-title">搭船至下關 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=関門連絡船+門司港のりば" target="_blank" rel="noopener">📍 門司港乘船處</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=唐戸桟橋" target="_blank" rel="noopener">📍 唐戶碼頭</a></div>
+            <div class="event-desc">每 20 分鐘一班。買票地點：門司港車站的<span class="hi">左前方</span>過馬路並走到大樓後面。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">下午</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">唐戶市場・赤間神宮 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=唐戸市場" target="_blank" rel="noopener">📍 唐戶市場</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=赤間神宮" target="_blank" rel="noopener">📍 赤間神宮</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=関門トンネル人道" target="_blank" rel="noopener">📍 關門隧道人行道</a></div>
+            <div class="event-desc">唐戶市場營業至 15:00。逛完後走<span class="hi">關門隧道人行道</span>回門司港（懶得走就搭船回去）。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">傍晚</span>
+              <span class="event-tag transport">交通</span>
+            </div>
+            <div class="event-title">回博多</div>
+            <div class="event-desc">不確定幾點，現場買票。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">晚上</span>
+              <span class="event-tag shop">逛街</span>
+            </div>
+            <div class="event-title">AMU PLAZA 百貨 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=AMU+PLAZA+博多" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">營業至 20:00，5F CITZEN</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">晚餐</span>
+              <span class="event-tag meal">美食</span>
+            </div>
+            <div class="event-title">麵屋兼虎 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=麺屋+兼虎+博多DEITOS" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">博多車站 拉麵街・博多 DEITOS 2 樓（營業至 22:30）</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 3 -->
+    <div class="day-panel" id="day-3">
+      <div class="day-header">
+        <div class="date">5 / 25</div>
+        <div class="day-name">MONDAY ・ 第三天</div>
+        <div class="theme">太宰府・天神</div>
+      </div>
+      <div class="timeline">
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">08:30~09:00</span>
+              <span class="event-tag transport">西鐵巴士直行</span>
+            </div>
+            <div class="event-title">博多巴士總站 → 太宰府 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=博多バスターミナル" target="_blank" rel="noopener">📍 巴士總站</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=西鉄太宰府駅" target="_blank" rel="noopener">📍 太宰府</a></div>
+            <div class="event-desc">
+              1 樓 11 號月台候車，刷交通卡。<br>
+              依照「博多口」指標走出一樓大廳，站前廣場右方灰色大樓即是巴士總站。<br>
+              <ul>
+                <li>08:30 → 09:12（42 分鐘）</li>
+                <li>08:45 → 09:27</li>
+                <li>09:00 → 09:42</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">上午</span>
+              <span class="event-tag attraction">景點</span>
+              <span class="event-tag meal">小吃</span>
+            </div>
+            <div class="event-title">太宰府表參道 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=太宰府表参道" target="_blank" rel="noopener">📍 表參道</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=スターバックス+太宰府天満宮表参道店" target="_blank" rel="noopener">📍 星巴克</a></div>
+            <div class="event-desc">
+              邊走邊吃：
+              <ul>
+                <li>梅枝餅</li>
+                <li>天山 草莓大福夾心餅</li>
+                <li>揚子江 肉包</li>
+                <li>太宰府星巴克（隈研吾設計）</li>
+                <li>味の明太子ふくや 茶泡飯</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">上午</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">天滿宮 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=太宰府天満宮" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">日本三大天滿宮之一，學問之神祭祀地。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">午餐</span>
+              <span class="event-tag meal">美食</span>
+            </div>
+            <div class="event-title">拉麵 魁源 太宰府店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=ラーメン+おいげん+太宰府" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">らーめん おいげん，<span class="hi">推蝦蝦麵 + 辣木耳</span></div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">下午</span>
+              <span class="event-tag transport">公車</span>
+            </div>
+            <div class="event-title">竈門神社 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=宝満宮竈門神社" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">公車（內山線）→ 竈門神社 → 公車（西鐵太宰府站）</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">傍晚</span>
+              <span class="event-tag shop">逛街</span>
+            </div>
+            <div class="event-title">天神逛街 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=西鉄福岡天神駅" target="_blank" rel="noopener">📍 天神</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=ミーナ天神" target="_blank" rel="noopener">📍 MINA</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=大丸福岡天神店" target="_blank" rel="noopener">📍 大丸</a></div>
+            <div class="event-desc">
+              搭地鐵回天神：
+              <ul>
+                <li>FULL FULL 法棍</li>
+                <li>MINA 百貨</li>
+                <li>大丸百貨 B1F COACH</li>
+              </ul>
+              （營業至 20:00）
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">晚餐</span>
+              <span class="event-tag meal">美食</span>
+            </div>
+            <div class="event-title">黒毛和牛 博多和牛まぶし 武蔵【天神店】 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=博多和牛まぶし+武蔵+天神店" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">營業至 22:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 4 -->
+    <div class="day-panel" id="day-4">
+      <div class="day-header">
+        <div class="date">5 / 26</div>
+        <div class="day-name">TUESDAY ・ 第四天</div>
+        <div class="theme">由布院</div>
+      </div>
+      <div class="timeline">
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">08:48 → 10:59</span>
+              <span class="event-tag booked">已訂 QR</span>
+              <span class="event-tag transport">高速巴士</span>
+            </div>
+            <div class="event-title">博多 → 由布院 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=博多バスターミナル" target="_blank" rel="noopener">📍 巴士總站</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=由布院駅" target="_blank" rel="noopener">📍 由布院</a></div>
+            <div class="event-desc">
+              博多巴士總站 3 樓 34 號月台<br>
+              座位：<span class="hi">8A・8B・9A・9B・10C・10D</span>
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">午餐</span>
+              <span class="event-tag meal">美食</span>
+            </div>
+            <div class="event-title">湯布院和食處 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=湯布院+鰻一" target="_blank" rel="noopener">📍 鰻一</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=石臼挽手打十割蕎麦+泉+湯布院" target="_blank" rel="noopener">📍 蕎麥麵</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=由布まぶし+心+由布院駅前" target="_blank" rel="noopener">📍 由布釜飯心</a></div>
+            <div class="event-desc">
+              三選一：
+              <ul>
+                <li>鰻一</li>
+                <li>石臼挽手打十割蕎麥麵</li>
+                <li>溫川由布釜飯「心」</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">下午</span>
+              <span class="event-tag attraction">景點</span>
+              <span class="event-tag meal">小吃</span>
+            </div>
+            <div class="event-title">湯之坪街道 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=湯の坪街道" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">
+              邊走邊吃：
+              <ul>
+                <li>金賞 可樂餅</li>
+                <li>吉吾 炸雞</li>
+                <li>鞠智 銅鑼燒</li>
+                <li>Milch 半熟起司蛋糕</li>
+                <li>5toku 抹茶</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">下午</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">湯布院花卉村・金鱗湖 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=湯布院フローラルヴィレッジ" target="_blank" rel="noopener">📍 花卉村</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=金鱗湖" target="_blank" rel="noopener">📍 金鱗湖</a></div>
+            <div class="event-desc">童話般的村落與夢幻倒影湖景。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">17:17 → 19:27</span>
+              <span class="event-tag booked">已訂 QR</span>
+              <span class="event-tag transport">由布院之森</span>
+            </div>
+            <div class="event-title">由布院 → 博多 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=由布院駅" target="_blank" rel="noopener">📍 由布院駅</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=博多駅" target="_blank" rel="noopener">📍 博多駅</a></div>
+            <div class="event-desc"><span class="hi">QR CODE 機台換票</span></div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">20:30</span>
+              <span class="event-tag booked">已訂位</span>
+              <span class="event-tag meal">晚餐</span>
+            </div>
+            <div class="event-title">藥院燒肉 博多店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=薬院焼肉+博多店" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">人氣燒肉名店，已預約 20:30。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 5 -->
+    <div class="day-panel" id="day-5">
+      <div class="day-header">
+        <div class="date">5 / 27</div>
+        <div class="day-name">WEDNESDAY ・ 第五天</div>
+        <div class="theme">糸島（自駕一日遊）</div>
+      </div>
+      <div class="timeline">
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">08:00 - 19:00</span>
+              <span class="event-tag transport">租車</span>
+            </div>
+            <div class="event-title">糸島自駕一日遊 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=糸島市" target="_blank" rel="noopener">📍 糸島</a></div>
+            <div class="event-desc">租車時段：上午 8 點至晚間 7 點。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">10:00~</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">Mataichi 之鹽製鹽所 工房 Tottan <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=またいちの塩+工房とったん" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">傳統製鹽工房，可購買特色鹽。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">上午</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">糸島のトトロの森（龍貓森林） <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=糸島のトトロの森" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">Itoshima's Totoro Forest，宛如走入動畫場景。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">中午前</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">糸島 LONDON BUS CAFE <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=糸島+London+Bus+Cafe" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">經典紅色雙層巴士改裝咖啡廳。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">14:00 - 15:20</span>
+              <span class="event-tag booked">已訂位</span>
+              <span class="event-tag meal">午餐</span>
+            </div>
+            <div class="event-title">糸島海鮮堂 二見ヶ浦本店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=糸島海鮮堂+二見ヶ浦本店" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">糸島最受歡迎的海鮮丼。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">下午</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">海中鳥居・夫婦岩・Palm Beach <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=櫻井二見ヶ浦+夫婦岩" target="_blank" rel="noopener">📍 夫婦岩</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Palm+Beach+The+Garden+糸島" target="_blank" rel="noopener">📍 Palm Beach</a></div>
+            <div class="event-desc">
+              絕景 MARKET → 櫻井二見ヶ浦夫婦岩 → Palm Beach<br>
+              （都在附近，<span class="hi">用走的</span>即可）
+            </div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">下午</span>
+              <span class="event-tag attraction">打卡</span>
+            </div>
+            <div class="event-title">Palm Tree Swing 棕櫚樹鞦韆 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=ヤシの木ブランコ+糸島" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">ヤシの木ブランコ，海邊 IG 必拍鞦韆。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">20:00 - 20:15</span>
+              <span class="event-tag meal">晚餐</span>
+            </div>
+            <div class="event-title">一蘭拉麵總本店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=一蘭+総本店+博多" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">還車後前往，<span class="hi">可以看表演</span>。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">晚餐選項</span>
+              <span class="event-tag meal">美食</span>
+            </div>
+            <div class="event-title">水炊名店 鳥田 博多本店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=水たき+とり田+博多本店" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">或屋台、或其他名店。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">夜遊</span>
+              <span class="event-tag shop">逛街</span>
+            </div>
+            <div class="event-title">唐吉訶德 中洲店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=ドン・キホーテ+中洲店" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">採購伴手禮、藥妝。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 6 -->
+    <div class="day-panel" id="day-6">
+      <div class="day-header">
+        <div class="date">5 / 28</div>
+        <div class="day-name">THURSDAY ・ 第六天</div>
+        <div class="theme">博多 → 桃園・歸國</div>
+      </div>
+      <div class="timeline">
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">08:00~</span>
+              <span class="event-tag meal">早餐</span>
+            </div>
+            <div class="event-title">Menya ISHII 烏龍麵 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=麺屋いし井+博多" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc"><span class="hi">很排，要有心理準備</span>，看評論 9 點前去不太排。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">11:00 前</span>
+              <span class="event-tag transport">退房</span>
+            </div>
+            <div class="event-title">飯店 Check Out <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Amistad+Hotel+Fukuoka" target="_blank" rel="noopener">📍 飯店</a></div>
+            <div class="event-desc">11:00 前要退房，<span class="hi">先寄放行李在飯店</span>。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">上午</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">麵包超人博物館 5F <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=福岡アンパンマンこどもミュージアム" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">門票 ¥4000/人</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">午餐</span>
+              <span class="event-tag meal">美食</span>
+            </div>
+            <div class="event-title">炸豬排 光（akari）冷泉公園店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=とんかつ+光+冷泉公園店" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">不餓的話可以跳過，去大濠公園的咖啡廳。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">下午（17:00 前離開）</span>
+              <span class="event-tag attraction">景點</span>
+            </div>
+            <div class="event-title">大濠公園・福岡市美術館 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=大濠公園" target="_blank" rel="noopener">📍 大濠公園</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=福岡市美術館" target="_blank" rel="noopener">📍 美術館</a></div>
+            <div class="event-desc">福岡市美術館有<span class="hi">草間彌生南瓜</span>。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">傍晚</span>
+              <span class="event-tag shop">伴手禮</span>
+            </div>
+            <div class="event-title">島本 博多駅前店 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=島本+博多駅前店+明太子" target="_blank" rel="noopener">📍 地圖</a></div>
+            <div class="event-desc">買明太子醬，<span class="hi">祇園站一號出口</span>。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">18:30 前</span>
+              <span class="event-tag transport">交通</span>
+            </div>
+            <div class="event-title">回飯店領行李・前往機場 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Amistad+Hotel+Fukuoka" target="_blank" rel="noopener">📍 飯店</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=福岡空港第1ターミナル" target="_blank" rel="noopener">📍 機場</a></div>
+            <div class="event-desc">請<span class="hi">飯店幫忙叫計程車</span>。</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-card">
+            <div class="event-meta">
+              <span class="event-time">21:00 → 22:30</span>
+              <span class="event-tag transport">航班 CI117</span>
+            </div>
+            <div class="event-title">福岡機場 第一航廈 → 桃園機場 第二航廈 <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=福岡空港国際線ターミナル" target="_blank" rel="noopener">📍 福岡國際線</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=桃園國際機場第二航廈" target="_blank" rel="noopener">📍 桃園</a></div>
+            <div class="event-desc">回到台灣，旅程結束。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 博多車站好店 -->
+<section class="shopping-section">
+  <div class="container">
+    <div class="section-title">
+      <span class="jp">H A K A T A ・ S T A T I O N</span>
+      <h2>博多車站推薦</h2>
+    </div>
+    <div class="shop-grid">
+      <div class="shop-card">
+        <span class="ico">🍡</span>
+        <h4>Imonne Hakata</h4>
+        <p>1F・人氣和菓子甜點</p>
+        <a class="map-link" style="margin-top: 12px;" href="https://www.google.com/maps/search/?api=1&query=Imonne+Hakata+博多" target="_blank" rel="noopener">📍 地圖</a>
+      </div>
+      <div class="shop-card">
+        <span class="ico">🍮</span>
+        <h4>治一郎</h4>
+        <p>1F 中央口附近・招牌布丁</p>
+        <a class="map-link" style="margin-top: 12px;" href="https://www.google.com/maps/search/?api=1&query=治一郎+博多駅" target="_blank" rel="noopener">📍 地圖</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="jp">A R I G A T O</div>
+  <div>FUKUOKA TRAVEL ・ 2025/05/23 — 05/28</div>
+</footer>
+
+<script>
+  const tabs = document.querySelectorAll('.day-tab');
+  const panels = document.querySelectorAll('.day-panel');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const day = tab.dataset.day;
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById('day-' + day).classList.add('active');
+      window.scrollTo({ top: tab.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
